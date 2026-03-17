@@ -8,6 +8,10 @@
 
 > Causally-Aware Monte Carlo Tree Search for Long-Horizon Strategy Planning in Emotional Support Conversations
 
+## Epoch 1- Latency Enhancement
+
+> Latency-optimized and causally-aware Monte Carlo Tree Search for Long-Horizon Planning in Emotional Support Conversations
+
 ---
 
 ## Data Strategy
