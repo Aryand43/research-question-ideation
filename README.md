@@ -1,5 +1,4 @@
 # research-question-ideation
-Here’s the updated concise version:
 
 ---
 
